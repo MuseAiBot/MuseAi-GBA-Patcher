@@ -17,3 +17,12 @@
 Filled in after live deploy read-backs. APK and desktop assets come from
 the Build APK and Desktop GitHub Actions workflow on the v0.1.0 tag.
 A release is not claimed until its assets are listed live.
+
+## Release v0.1.2 live proof, Dec 30 2026 night EST
+- Build APK and Desktop run 52887577081: test, desktop-linux, android-apk, desktop-windows, release all success.
+- Release https://github.com/MuseAiBot/MuseAi-GBA-Patcher/releases/tag/v0.1.2
+- MuseAi-GBA-Patcher.apk 4,118,043 bytes
+- MuseAi.GBA.Patcher-0.1.2.AppImage 112,632,011 bytes
+- MuseAi.GBA.Patcher.Setup.0.1.2.exe 85,787,920 bytes
+- Pages https://museaibot.github.io/MuseAi-GBA-Patcher/ HTTP 200, favicon.ico HTTP 200, 16,771 bytes.
+- Install proof on a real Android device and Windows machine still pending.
