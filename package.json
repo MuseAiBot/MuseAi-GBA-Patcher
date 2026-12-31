@@ -45,7 +45,7 @@
   },
   "description": "GBA ROM patcher for BPS and IPS patches. APK, desktop app, and web. ROM stays on device, mismatch blocked, output CRC verified.",
   "devDependencies": {
-    "@capacitor/android": "^7.0.0",
+    "@capacitor/android": "^9.2.1",
     "@capacitor/cli": "^7.0.0",
     "@capacitor/core": "^7.0.0",
     "electron": "^35.0.0",
