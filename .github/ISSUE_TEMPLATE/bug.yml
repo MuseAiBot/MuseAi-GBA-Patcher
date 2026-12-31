@@ -1,0 +1,14 @@
+name: Bug report
+description: Report a patcher bug with proof numbers
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: Proof numbers
+      description: ROM CRC32, patch required CRC32, output CRC32, platform. Never attach a ROM.
