@@ -4,6 +4,8 @@ GBA ROM patcher that gives out an Android APK, a desktop app, and a web page fro
 
 ![MuseAi GBA Patcher hero](assets/hero.png)
 
+Build APK and Desktop workflow builds the Android APK, Linux AppImage, and Windows installer on every v tag.
+
 ## Downloads
 
 - Android APK, Linux AppImage, and Windows installer are built by GitHub Actions and attached to each release: https://github.com/MuseAiBot/MuseAi-GBA-Patcher/releases
