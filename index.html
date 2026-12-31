@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MuseAi GBA Patcher</title>
+<meta name="description" content="GBA ROM patcher for BPS and IPS patches. ROM stays on your device. Mismatch blocked. Output CRC verified.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="assets/favicon-32x32.png" alt="" width="32" height="32"> MuseAi GBA Patcher</div>
+  <nav>
+    <a class="btn ghost" href="https://auth.fedpromptly.com/">Log In</a>
+    <a class="btn" href="https://auth.fedpromptly.com/">Sign Up</a>
+  </nav>
+</header>
+<main>
+  <h1>PATCHER</h1>
+  <p class="sub">BPS and IPS patching on your device. Your ROM never uploads. Wrong base gets blocked. Output CRC gets verified before download.</p>
+
+  <section class="machine" aria-label="ROM patcher">
+    <label class="slot" id="romSlot">
+      <span class="slot-title">ROM FILE</span>
+      <span class="slot-name" id="romName">Tap to choose your exact game</span>
+      <span class="hash" id="romHash">CRC32 -</span>
+      <input type="file" id="romInput" accept=".gba,.gb,.gbc,.bin">
+    </label>
+    <div class="core" id="core">+</div>
+    <label class="slot" id="patchSlot">
+      <span class="slot-title">PATCH FILE</span>
+      <span class="slot-name" id="patchName">Tap to choose BPS or IPS</span>
+      <span class="hash" id="patchHash">Required CRC32 -</span>
+      <input type="file" id="patchInput" accept=".bps,.ips">
+    </label>
+  </section>
+
+  <div id="status" class="status">Choose a ROM and a patch.</div>
+  <button id="applyBtn" class="apply" disabled>Apply patch</button>
+  <button id="selfTestBtn" class="ghost wide">Run self-test</button>
+
+  <section class="card">
+    <h2>Known check: Pokemon Demoted</h2>
+    <p>Requires Emerald CRC32 <code>1f1c08fb</code>. Output CRC32 <code>b33a4816</code>, 33,554,432 bytes. The old proof patch requiring <code>34af39be</code> is wrong-base and must block against retail Emerald.</p>
+  </section>
+
+  <section class="card">
+    <h2>Proof log</h2>
+    <p>Every pass, block, and self-test is recorded on this device with hashes only, never ROM bytes.</p>
+    <div id="proofLog"></div>
+    <button id="exportBtn" class="ghost">Export proof JSON</button>
+  </section>
+</main>
+<footer>Patch only. No ROMs included, hosted, or uploaded. © 2026 GIT-FED</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
