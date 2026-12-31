@@ -26,7 +26,7 @@ jobs:
           node-version: "22"
       - run: npm install
       - run: npm run dist:linux
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: MuseAi-GBA-Patcher-Linux-AppImage
           path: dist/*.AppImage
@@ -40,7 +40,7 @@ jobs:
           node-version: "22"
       - run: npm install
       - run: npm run dist:win
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: MuseAi-GBA-Patcher-Windows
           path: dist/*.exe
@@ -67,7 +67,7 @@ jobs:
           cp assets/icon-512.png android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png
       - run: cd android && ./gradlew assembleDebug
       - run: cp android/app/build/outputs/apk/debug/app-debug.apk MuseAi-GBA-Patcher.apk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: MuseAi-GBA-Patcher-APK
           path: MuseAi-GBA-Patcher.apk
