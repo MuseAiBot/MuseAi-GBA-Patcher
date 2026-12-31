@@ -58,13 +58,13 @@
     "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
     "android:sync": "npm run sync-www && npx cap sync android",
     "desktop": "electron .",
-    "dist": "electron-builder",
-    "dist:linux": "electron-builder --linux AppImage",
-    "dist:mac": "electron-builder --mac dmg",
-    "dist:win": "electron-builder --win nsis",
+    "dist": "electron-builder --publish never",
+    "dist:linux": "electron-builder --linux AppImage --publish never",
+    "dist:mac": "electron-builder --mac dmg --publish never",
+    "dist:win": "electron-builder --win nsis --publish never",
     "sync-www": "node scripts/sync-www.mjs",
     "test": "node --test tests/*.test.mjs"
   },
   "type": "module",
-  "version": "0.1.1"
+  "version": "0.1.2"
 }
