@@ -1,0 +1,70 @@
+{
+  "author": "Git-FED",
+  "build": {
+    "appId": "com.fedpromptly.museai.gba.patcher",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "index.html",
+      "styles.css",
+      "app.js",
+      "patcher.js",
+      "favicon.ico",
+      "favicon.svg",
+      "manifest.webmanifest",
+      "assets/**",
+      "electron/**",
+      "package.json"
+    ],
+    "linux": {
+      "category": "Utility",
+      "icon": "assets/icon-512.png",
+      "target": [
+        "AppImage"
+      ]
+    },
+    "mac": {
+      "category": "public.app-category.utilities",
+      "icon": "assets/icon-512.png",
+      "target": [
+        "dmg"
+      ]
+    },
+    "nsis": {
+      "allowToChangeInstallationDirectory": true,
+      "oneClick": false
+    },
+    "productName": "MuseAi GBA Patcher",
+    "win": {
+      "icon": "assets/icon-512.png",
+      "target": [
+        "nsis"
+      ]
+    }
+  },
+  "description": "GBA ROM patcher for BPS and IPS patches. APK, desktop app, and web. ROM stays on device, mismatch blocked, output CRC verified.",
+  "devDependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/cli": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "electron": "^35.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "license": "MIT",
+  "main": "electron/main.cjs",
+  "name": "museai-gba-patcher",
+  "scripts": {
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "android:sync": "npm run sync-www && npx cap sync android",
+    "desktop": "electron .",
+    "dist": "electron-builder",
+    "dist:linux": "electron-builder --linux AppImage",
+    "dist:mac": "electron-builder --mac dmg",
+    "dist:win": "electron-builder --win nsis",
+    "sync-www": "node scripts/sync-www.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
