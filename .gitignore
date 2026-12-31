@@ -1,0 +1,13 @@
+node_modules/
+dist/
+www/
+android/
+*.gba
+*.gb
+*.gbc
+*.sav
+*.ss1
+*.apk
+*.AppImage
+*.exe
+.DS_Store
